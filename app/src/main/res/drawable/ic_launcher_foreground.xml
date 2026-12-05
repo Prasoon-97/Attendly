@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- glass calendar body -->
+    <path
+        android:fillColor="#2EFFFFFF"
+        android:strokeColor="#D9FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M41,34h26a9,9 0,0 1,9 9v24a9,9 0,0 1,-9 9h-26a9,9 0,0 1,-9 -9v-24a9,9 0,0 1,9 -9z" />
+    <!-- header divider -->
+    <path
+        android:strokeColor="#8CFFFFFF"
+        android:strokeWidth="1.6"
+        android:pathData="M33,46h42" />
+    <!-- binder rings -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M45,30v7M63,30v7" />
+    <!-- blue attended dot -->
+    <path
+        android:fillColor="#FF3B82F6"
+        android:pathData="M54,61m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <!-- check -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M49.8,61.2l3,3l5.6,-6" />
+</vector>
