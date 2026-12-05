@@ -16,12 +16,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      # Installs Gradle directly, so the build doesn't need gradle-wrapper.jar
       - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
 
       - name: Build release APK
-        run: |
-          chmod +x gradlew
-          ./gradlew assembleRelease --stacktrace
+        run: gradle assembleRelease --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:
